@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:15:50Z",
+  "generated_at": "2026-12-04T12:43:25Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -81,8 +81,8 @@
     "points": 2497,
     "root_owns": 328,
     "user_owns": 343,
-    "challenge_owns": 444,
-    "ranking": 10,
+    "challenge_owns": 445,
+    "ranking": 9,
     "member_count": 17,
     "members": [
       {
@@ -143,8 +143,8 @@
         "name": "RedSec0x",
         "rank": "Hacker",
         "points": 223,
-        "root_owns": 50,
-        "user_owns": 60,
+        "root_owns": 51,
+        "user_owns": 61,
         "country": "US",
         "is_captain": false
       },
