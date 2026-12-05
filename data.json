@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:07:16Z",
+  "generated_at": "2026-12-05T23:46:08Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -88,9 +88,9 @@
       {
         "name": "SOOBIKv2",
         "rank": "Omniscient",
-        "points": 2077,
-        "root_owns": 83,
-        "user_owns": 83,
+        "points": 2107,
+        "root_owns": 84,
+        "user_owns": 84,
         "country": "FR",
         "is_captain": false
       },
@@ -106,9 +106,9 @@
       {
         "name": "ANameNotMine",
         "rank": "Pro Hacker",
-        "points": 520,
-        "root_owns": 140,
-        "user_owns": 152,
+        "points": 549,
+        "root_owns": 141,
+        "user_owns": 153,
         "country": "HR",
         "is_captain": false
       },
@@ -117,7 +117,7 @@
         "rank": "Pro Hacker",
         "points": 463,
         "root_owns": 105,
-        "user_owns": 106,
+        "user_owns": 107,
         "country": "IQ",
         "is_captain": false
       },
