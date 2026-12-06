@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:46:08Z",
+  "generated_at": "2026-12-06T05:34:15Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -78,9 +78,9 @@
   "team": {
     "id": 7247,
     "name": "VXON",
-    "points": 2497,
-    "root_owns": 328,
-    "user_owns": 343,
+    "points": 2482,
+    "root_owns": 329,
+    "user_owns": 344,
     "challenge_owns": 447,
     "ranking": 8,
     "member_count": 17,
