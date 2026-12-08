@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:37:25Z",
+  "generated_at": "2026-12-08T22:59:35Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -81,14 +81,14 @@
     "points": 2482,
     "root_owns": 329,
     "user_owns": 344,
-    "challenge_owns": 447,
+    "challenge_owns": 448,
     "ranking": 8,
     "member_count": 17,
     "members": [
       {
         "name": "SOOBIKv2",
         "rank": "Omniscient",
-        "points": 2110,
+        "points": 2107,
         "root_owns": 84,
         "user_owns": 84,
         "country": "FR",
