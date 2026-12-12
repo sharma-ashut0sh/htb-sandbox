@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:25:34Z",
+  "generated_at": "2026-12-12T09:06:08Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -28,7 +28,7 @@
       {
         "name": "Crypto",
         "solved": 1,
-        "total": 133,
+        "total": 134,
         "completion": 1
       },
       {
@@ -78,17 +78,17 @@
   "team": {
     "id": 7247,
     "name": "VXON",
-    "points": 2482,
-    "root_owns": 329,
-    "user_owns": 344,
-    "challenge_owns": 449,
+    "points": 2483,
+    "root_owns": 330,
+    "user_owns": 345,
+    "challenge_owns": 451,
     "ranking": 8,
     "member_count": 17,
     "members": [
       {
         "name": "SOOBIKv2",
         "rank": "Omniscient",
-        "points": 2107,
+        "points": 2108,
         "root_owns": 85,
         "user_owns": 85,
         "country": "FR",
