@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:49:52Z",
+  "generated_at": "2026-12-13T20:49:43Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -97,9 +97,9 @@
       {
         "name": "knockingd00r",
         "rank": "Pro Hacker",
-        "points": 611,
-        "root_owns": 79,
-        "user_owns": 87,
+        "points": 592,
+        "root_owns": 80,
+        "user_owns": 88,
         "country": "MA",
         "is_captain": false
       },
@@ -107,8 +107,8 @@
         "name": "ANameNotMine",
         "rank": "Pro Hacker",
         "points": 549,
-        "root_owns": 141,
-        "user_owns": 153,
+        "root_owns": 142,
+        "user_owns": 154,
         "country": "HR",
         "is_captain": false
       },
@@ -119,15 +119,6 @@
         "root_owns": 106,
         "user_owns": 107,
         "country": "IQ",
-        "is_captain": false
-      },
-      {
-        "name": "Papalo007",
-        "rank": "Pro Hacker",
-        "points": 237,
-        "root_owns": 84,
-        "user_owns": 84,
-        "country": "GR",
         "is_captain": false
       },
       {
@@ -146,6 +137,15 @@
         "root_owns": 191,
         "user_owns": 204,
         "country": "IQ",
+        "is_captain": false
+      },
+      {
+        "name": "Papalo007",
+        "rank": "Pro Hacker",
+        "points": 209,
+        "root_owns": 85,
+        "user_owns": 85,
+        "country": "GR",
         "is_captain": false
       },
       {
