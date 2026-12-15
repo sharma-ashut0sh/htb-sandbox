@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:10:28Z",
+  "generated_at": "2026-12-15T13:39:29Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -107,8 +107,8 @@
         "name": "ANameNotMine",
         "rank": "Pro Hacker",
         "points": 549,
-        "root_owns": 142,
-        "user_owns": 154,
+        "root_owns": 143,
+        "user_owns": 155,
         "country": "HR",
         "is_captain": false
       },
