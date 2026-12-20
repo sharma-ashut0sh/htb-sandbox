@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:32:37Z",
+  "generated_at": "2026-12-20T16:44:14Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -143,8 +143,8 @@
         "name": "Papalo007",
         "rank": "Pro Hacker",
         "points": 209,
-        "root_owns": 85,
-        "user_owns": 85,
+        "root_owns": 86,
+        "user_owns": 86,
         "country": "GR",
         "is_captain": false
       },
@@ -206,8 +206,8 @@
         "name": "jbrgn",
         "rank": "Pro Hacker",
         "points": 1,
-        "root_owns": 86,
-        "user_owns": 87,
+        "root_owns": 87,
+        "user_owns": 88,
         "country": "GB",
         "is_captain": false
       },
